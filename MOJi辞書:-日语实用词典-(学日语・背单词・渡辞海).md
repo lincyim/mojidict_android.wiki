@@ -21,5 +21,5 @@ MOJi辞書『お客様の笑顏、MOJiの幸せ』
 
 前方路漫漫，愿大家携手并进，记得联系我们：
 <pre>邮箱：mojidic@gmail.com
-官网：http://mojiarc.com/
+官网：http://mojitec.com/
 微博：http://weibo.com/mojidic</pre>
